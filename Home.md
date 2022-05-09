@@ -1,0 +1,11 @@
+Welcome to the BAS475FinalApp wiki!
+Once you click on the "Australian Stock Market News" tab, you will be redirected to a web page that shows the latest Australian Stock Market News
+Under the "Choose Your Item" tab you will be able to pick the Australian Region, along with being able to chose the retail industry that you want to explore. You will also be able to see the date range that you want to see. Once you chose your preferences the graph will change to show your choice over time.
+Under the "Let's Plot!" tab you will be able to pick plotting many types of graphs including Seasonality, AutoCorelation, White Noise, and both Additive and Multiplicative Decomposition
+Under the "Plotting" sub tab you will be able to pick between Seasonality, AutoCorelation, and White Noise. You have to click on one of the choices to see the graph. Whenever you want to see the next plot you have to click on that one that you previously clicked then click on the graph that you want to see next
+Under the "Decomposition" sub tab you will be able to pick between Additive and Multiplicative Decomposition. You have to click on one of the choices to see the graph. Whenever you want to see the next plot you have to click on that one that you previously clicked then click on the graph that you want to see next
+Under the "Let's Forecast!" tab you will be able to forecast through many techniques
+Under the "Forecast Length?" tab you can use the slider input to choose how many months in the future that you would like to forecast
+Under the "Basic Models!" sub tab you will be able to look at the NAIVE, Seasonal NAIVE, Drift, Linear, and the MEAN models of forecasting.
+Under the "ETS" sub tab you will be using Exponential Smoothing technique of both Holt's and Holt's Winters to get your forecast
+Under the "ARIMA" sub tab you will be using ARIMA models to get your forecast. There will be pre-made ARIMA models like the ARIMA210, but there will also be an AUTO ARIMA model and a Stepwise ARIMA Model. Finally you will also be able to make your own ARIMA model selecting the pdq through the number input and selecting "ARIMA"
